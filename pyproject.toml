@@ -11,6 +11,7 @@ dependencies = [
     "flet>=1.1.4",
     "gtts>=2.5.4",
     "mediapipe>=1.5.0",
+    "miniaudio>=1.73",
     "opencv-python>=5.1.0.95",
     "pygame>=2.6.1",
 ]
